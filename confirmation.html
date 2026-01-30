@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking Confirmed</title>
+  <link rel="stylesheet" href="css/confirmation.css" />
+</head>
+<body>
+
+  <div class="confirm-card">
+  <h1>✅ Appointment Confirmed</h1>
+
+  <div class="details">
+    <p><strong>Student:</strong> <span id="student"></span></p>
+    <p><strong>Teacher:</strong> <span id="teacher"></span></p>
+    <p><strong>Date:</strong> <span id="date"></span></p>
+    <p><strong>Time:</strong> <span id="time"></span></p>
+  </div>
+
+  <a href="booking.html">Book Another Appointment</a>
+
+  <!-- ✅ ADD THIS EXACTLY HERE -->
+  <a href="profile.html" style="display:block; margin-top:15px;">
+    Go to Profile
+  </a>
+</div>
+
+
+  <script src="js/confirmation.js"></script>
+  <script>
+  setTimeout(() => {
+    window.location.href = "profile.html";
+  }, 3000);
+</script>
+
+</body>
+</html>

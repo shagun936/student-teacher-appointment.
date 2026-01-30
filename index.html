@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student–Teacher Appointment</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #4b0055, #7a0c7a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #e0cfe6;
+      max-width: 420px;
+    }
+
+    .auth-card {
+      background: white;
+      color: #333;
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      text-align: center;
+    }
+
+    .auth-card h2 {
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      margin-top: 12px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-login {
+      background: #6a0dad;
+      color: white;
+    }
+
+    .btn-login:hover {
+      background: #530a86;
+    }
+
+    .btn-register {
+      background: #ece6f2;
+      color: #333;
+    }
+
+    .btn-register:hover {
+      background: #ddd4e8;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero p {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Left Branding -->
+    <div class="hero">
+      <h1>Student–Teacher Appointment</h1>
+      <p>
+        Book appointments with teachers easily, manage schedules efficiently,
+        and communicate professionally — all in one platform.
+      </p>
+    </div>
+
+    <!-- Right Auth Card -->
+    <div class="auth-card">
+      <h2>Get Started</h2>
+
+      <button class="btn btn-login" onclick="location.href='login.html'">
+        Login
+      </button>
+
+      <button class="btn btn-register" onclick="location.href='register.html'">
+        Register
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>

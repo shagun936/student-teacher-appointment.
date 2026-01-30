@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <a href="profile.html" style="color:white; text-decoration:none;">
+</a>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+  <div class="nav-title">Student–Teacher Appointment</div>
+
+  <a href="profile.html" class="nav-profile">
+    <span class="avatar">👤</span>
+    <span class="text">Profile</span>
+  </a>
+</header>
+
+  </a>
+</header>
+
+
+  <div class="container">
+    <div class="left">
+      <h1>Student–Teacher Appointment</h1>
+      <p>Book your meeting with teachers easily and professionally.</p>
+    </div>
+
+    <div class="right">
+      <form class="card">
+        <h2>Book Appointment</h2>
+
+        <input type="text" placeholder="Student Name" required />
+
+        <select required>
+  <option value="" disabled selected>Select Teacher</option>
+  <option value="maths">Prof. Anjali Sharma (Mathematics)</option>
+  <option value="cs">Dr. Rahul Verma (Computer Science)</option>
+  <option value="physics">Prof. Neha Iyer (Physics)</option>
+  <option value="english">Dr. Amit Kulkarni (English)</option>
+</select>
+
+
+        <input type="date" required />
+        <input type="time" required />
+
+        <button type="submit">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="js/booking.js"></script>
+  <script type="module">
+  import { auth } from "./js/firebase.js";
+  import { onAuthStateChanged } 
+  from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+  onAuthStateChanged(auth, (user) => {
+    if (!user) {
+      window.location.href = "login.html";
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Profile</title>
+  <script type="module" src="js/profile.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #4b0055, #7a0c7a);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    .profile-card {
+      background: #fff;
+      width: 420px;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+
+    .profile-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #6a0dad, #9b4dcc);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      color: white;
+      margin: 0 auto 12px;
+    }
+
+    .profile-header h2 {
+      margin: 0;
+    }
+
+    .section {
+      margin-top: 20px;
+    }
+
+    .section h4 {
+      margin-bottom: 10px;
+      color: #555;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .info-box {
+      background: #f6f6f8;
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+
+    .info-box span:first-child {
+      color: #666;
+    }
+
+    .info-box span:last-child {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .actions {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .btn-logout {
+      background: #6a0dad;
+      color: white;
+    }
+
+    .btn-logout:hover {
+      background: #530a86;
+    }
+
+    .btn-secondary {
+      background: #e6e6eb;
+      color: #333;
+    }
+
+    .btn-secondary:hover {
+      background: #d8d8df;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-card">
+    <div class="profile-header">
+      <div class="avatar">👤</div>
+      <h2>My Profile</h2>
+    </div>
+
+    <div class="section">
+      <h4>Account Information</h4>
+      <div class="info-box">
+        <span>Email</span>
+        <span id="email">—</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h4>User Details</h4>
+      <div class="info-box">
+        <span>Role</span>
+        <span id="role">—</span>
+      </div>
+      <div class="info-box">
+        <span>Status</span>
+        <span>Active</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-secondary" disabled>Edit Profile</button>
+      <button class="btn btn-logout" id="logoutBtn">Logout</button>
+    </div>
+  </div>
+
+</body>
+</html>
